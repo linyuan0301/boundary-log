@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "boundary-log"
+version = "0.1.0"
+description = "Track personal boundaries and how well you hold them."
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.scripts]
+bl = "bl:cli"
+
+[tool.setuptools]
+py-modules = ["bl"]
